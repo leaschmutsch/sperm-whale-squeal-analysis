@@ -2,7 +2,6 @@
 # Custom R implementation informed by the methodological approach
 # described in Weir et al. (2007).
 # Developed independently with AI-assisted programming (Claude).
-# No source code from Weir et al. (2007) was reused or modified.
 # Automated analysis and optional manual validation
 # Run sections 1, 2 and 5 (Source runs the standard analysis).
 # Sections 3 and 4: optional functions; calls are commented out.
