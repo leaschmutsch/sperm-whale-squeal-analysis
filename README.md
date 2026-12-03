@@ -1,6 +1,6 @@
 # Sperm whale squeals — ICI and click repetition rate analysis
 
-Material suplementario del TFM. Script en R basado en una adaptación de Weir et al. (2007). La validación manual de pulsos (secciones 3 y 4) se conserva como procedimiento opcional para futuros análisis; no se presupone que se haya realizado en el TFM.
+Script en R basado en una adaptación de Weir et al. (2007). La validación manual de pulsos (secciones 3 y 4) se conserva como procedimiento opcional para futuros análisis. 
 
 ## Datos de entrada y requisitos
 
@@ -87,4 +87,4 @@ La autocorrelación es una comprobación complementaria, no una validación inde
 
 ## Cambios respecto al script recibido
 
-Se actualizaron los nombres SQ13 y SQ08 y el umbral predeterminado. Se corrigió el origen temporal de los picos (primera muestra = 0), se protegió la división por el nivel local y se restringieron los ICIs a pares de pulsos dentro del mismo segmento, usando índices de muestra para asignarlos. Se añadieron controles básicos y registro de versiones. Estas correcciones pueden modificar resultados respecto a versiones anteriores, especialmente si se incluían ICIs que cruzaban límites de segmento. Volver a ejecutar y contrastar con la tabla definitiva antes de depositar el TFM. Si se usa esta versión, describir en metodología que ambos pulsos deben pertenecer al mismo segmento. No se ha ejecutado el script con los WAV originales ni comprobado en un entorno R en esta revisión.
+Se corrigió el origen temporal de los picos (primera muestra = 0), se protegió la división por el nivel local y se restringieron los ICIs a pares de pulsos dentro del mismo segmento, usando índices de muestra para asignarlos. Se añadieron controles básicos y registro de versiones. Estas correcciones pueden modificar resultados respecto a versiones anteriores, especialmente si se incluían ICIs que cruzaban límites de segmento. Volver a ejecutar y contrastar con la tabla definitiva. Si se usa esta versión, describir en metodología que ambos pulsos deben pertenecer al mismo segmento. No se ha ejecutado el script con los WAV originales ni comprobado en un entorno R en esta revisión. 
