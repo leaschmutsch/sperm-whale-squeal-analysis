@@ -157,7 +157,17 @@ Autocorrelation provides a complementary periodicity check, not independent vali
 
 The first sample is assigned time zero, division by the local envelope mean is protected against zero, and only ICIs whose two pulses belong to the same segment are retained. The script records R and package versions. The current implementation has not been executed against the original WAV files during this revision; verify the outputs against the reference analysis before using them in a publication. The input file list can be adapted to other datasets.
 
+## Squeal internal structure
 
+The `Squeal_internal_structure.R` script complements the ICI analysis by generating a fine-scale waveform illustrating the pulsed structure of sperm whale squeals and the measurement of inter-click intervals.
+
+The script uses the same click detection parameters as the ICI analysis and displays a 10-ms segment of the original, unfiltered waveform with normalized amplitude.
+
+Figures are exported in TIFF (600 dpi), PNG and PDF formats, together with processing parameters and R session information.
+
+![Internal structure of a sperm whale squeal](figures/E424.PAM165959_SQ07_internal_structure.png)
+
+*Individual click amplitude peaks within a 10-ms waveform segment of a convex squeal (E424, SQ07), illustrating the inter-click interval (ICI).*
 
 # Acoustic context visualization
 
