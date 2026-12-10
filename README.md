@@ -197,3 +197,11 @@ install.packages(c("tuneR", "ggplot2", "dplyr", "viridis", "patchwork", "scales"
 - R session information for computational reproducibility.
 
 The script calculates power spectral density from the original digital audio samples without applying filtering or noise reduction. Peak normalization is applied exclusively to the waveform visualization. Acoustic annotations are synchronized using their original temporal coordinates.
+
+
+### Example output
+
+![Acoustic context of sperm whale squeals](figures/E422_acoustic_context.png)
+
+Acoustic sequence recorded during sperm whale encounter E422 on 20 May 2026 at 16:11:55 UTC.
+
