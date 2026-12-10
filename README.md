@@ -205,3 +205,29 @@ The script calculates power spectral density from the original digital audio sam
 
 Acoustic sequence recorded during sperm whale encounter E422 on 20 May 2026 at 16:11:55 UTC.
 
+
+
+# Squeal contour visualization
+
+The `Squeal_contour_visualization.R` script generates a multipanel figure illustrating six sperm whale squeal contour categories following Weir et al. (2007): downsweep, upsweep, flat, concave, convex and variable.
+
+Representative audio excerpts are manually selected in Raven. Spectrograms are generated using the following parameters:
+
+- Sampling rate: 48 kHz
+- FFT size: 512
+- Window function: Hann
+- Overlap: 87.5%
+- Displayed frequency range: 0–12 kHz
+- PSD range: −125 to −60 dB FS/Hz
+- Colour palette: Viridis
+- Panel aspect ratio: 1:1
+
+No filtering or peak amplitude normalization is applied. All spectrograms share the same PSD colour scale.
+
+The script exports publication-quality figures in TIFF (600 dpi), PNG and PDF formats, together with a CSV file containing the processing parameters and a record of the R session information.
+
+### Example output
+
+![Representative sperm whale squeal contours](figures/Squeal_contours.png)
+
+*Spectrograms of six different squeal contours following Weir et al. (2007): (A) downsweep; (B) upsweep; (C) flat; (D) concave; (E) convex; and (F) variable.*
