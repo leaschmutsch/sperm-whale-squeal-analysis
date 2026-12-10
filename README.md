@@ -157,7 +157,9 @@ Autocorrelation provides a complementary periodicity check, not independent vali
 
 The first sample is assigned time zero, division by the local envelope mean is protected against zero, and only ICIs whose two pulses belong to the same segment are retained. The script records R and package versions. The current implementation has not been executed against the original WAV files during this revision; verify the outputs against the reference analysis before using them in a publication. The input file list can be adapted to other datasets.
 
-## Acoustic context visualization
+
+
+# Acoustic context visualization
 
 The `Squeal_acoustic_context_figure.R` script generates publication-quality figures combining acoustic annotations, normalized waveforms and spectrograms to illustrate the acoustic context of sperm whale squeals.
 
