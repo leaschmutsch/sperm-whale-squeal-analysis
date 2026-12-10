@@ -156,3 +156,42 @@ Autocorrelation provides a complementary periodicity check, not independent vali
 ## Reproducibility notes
 
 The first sample is assigned time zero, division by the local envelope mean is protected against zero, and only ICIs whose two pulses belong to the same segment are retained. The script records R and package versions. The current implementation has not been executed against the original WAV files during this revision; verify the outputs against the reference analysis before using them in a publication. The input file list can be adapted to other datasets.
+
+## Acoustic context visualization
+
+The `Squeal_acoustic_context_figure.R` script generates publication-quality figures combining acoustic annotations, normalized waveforms and spectrograms to illustrate the acoustic context of sperm whale squeals.
+
+### Input data
+
+- WAV audio excerpt.
+- Corresponding Raven selection table (.txt).
+- Start time of the excerpt relative to the original acoustic recording.
+- Recording channel and encounter identifier.
+
+### Spectrogram settings
+
+| Parameter | Value |
+|---|---|
+| Sampling frequency | 48 kHz |
+| FFT size | 512 samples |
+| Window function | Hann |
+| Overlap | 87.5% |
+| Displayed frequency range | 0–20 kHz |
+| PSD colour limits | −125 to −60 dB FS/Hz |
+| Colour palette | Viridis |
+
+### Required R packages
+
+```r
+install.packages(c("tuneR", "ggplot2", "dplyr", "viridis", "patchwork", "scales"))
+```
+
+### Outputs
+
+- High-resolution TIFF figures (600 dpi).
+- PNG and PDF figures.
+- Synchronized acoustic annotations (CSV).
+- Spectrogram and figure parameters (CSV).
+- R session information for computational reproducibility.
+
+The script calculates power spectral density from the original digital audio samples without applying filtering or noise reduction. Peak normalization is applied exclusively to the waveform visualization. Acoustic annotations are synchronized using their original temporal coordinates.
