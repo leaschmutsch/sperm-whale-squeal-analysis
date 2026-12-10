@@ -2,7 +2,6 @@
 # ============================================================
 # SPERM WHALE SQUEAL INTERNAL STRUCTURE
 # Fine-scale waveform and inter-click interval visualization
-# Figure layout inspired by Weir et al. (2007)
 # ============================================================
 
 library(tuneR)
